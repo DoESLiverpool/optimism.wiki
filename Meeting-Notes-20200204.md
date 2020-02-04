@@ -10,3 +10,4 @@ We modelled the system around three database tables (with a fourth as a later op
 
  * Slot Exceptions - This allows you to override the regular slot rules on a specific day. This is a later enhancement only mentioned here because it's on the photo!
 
+![IMG_2767](https://user-images.githubusercontent.com/27243/73787866-fd150800-4793-11ea-86c5-cd23179b28e3.jpg)
