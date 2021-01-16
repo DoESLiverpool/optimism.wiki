@@ -1,0 +1,1 @@
+Some experimentation with unit testing with Chai & Mocha. Currently we couldnt find anything of value to test so perhaps we need a refactor of the current API code. 
