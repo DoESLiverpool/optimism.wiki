@@ -1,0 +1,2 @@
+Chris updated the version of npm on his remaining laptop.
+Currently the API doesn't check whether the resources have been "used up". We amended bookingItems.api, but there is still work to do, so we haven't checked it back in.
